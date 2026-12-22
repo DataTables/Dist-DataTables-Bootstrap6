@@ -1,4 +1,4 @@
-/*! DataTables Bootstrap 5 integration
+/*! DataTables Bootstrap 6 integration
  * © SpryMedia Ltd - datatables.net/license
  */
 :root {
@@ -76,7 +76,7 @@ div.dt-scroll-body tfoot tr td div.dt-scroll-sizing {
   overflow: hidden !important;
 }
 
-/*! DataTables Bootstrap 5 integration
+/*! DataTables Bootstrap 6 integration
  * © SpryMedia Ltd - datatables.net/license
  */
 :root {
@@ -223,7 +223,7 @@ div.dt-scroll-body > table.dataTable > thead > tr > td {
   outline: var(--dt-order-header_outline-hover);
 }
 
-/*! DataTables Bootstrap 5 integration
+/*! DataTables Bootstrap 6 integration
  * © SpryMedia Ltd - datatables.net/license
  */
 :root {

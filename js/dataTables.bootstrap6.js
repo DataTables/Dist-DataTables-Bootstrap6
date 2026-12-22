@@ -1,4 +1,4 @@
-/*! DataTables Bootstrap 5 integration
+/*! DataTables Bootstrap 6 integration
  * © SpryMedia Ltd - datatables.net/license
  */
 
@@ -52,18 +52,18 @@ DataTable.util.object.assignDeep(DataTable.ext.classes, {
         input: 'form-control form-control-sm'
     },
     length: {
-        select: 'form-select form-select-sm'
+        select: 'form-control form-control-sm'
     },
     processing: {
         container: 'dt-processing card'
     },
     layout: {
-        row: 'row mt-2 justify-content-between',
-        cell: 'd-md-flex justify-content-between align-items-center',
+        row: 'row mt-3 justify-content-between',
+        cell: 'md:d-flex justify-content-between align-items-center',
         tableCell: 'col-12',
-        start: 'dt-layout-start col-md-auto me-auto',
-        end: 'dt-layout-end col-md-auto ms-auto',
-        full: 'dt-layout-full col-md'
+        start: 'dt-layout-start md:col-auto me-auto',
+        end: 'dt-layout-end md:col-auto ms-auto',
+        full: 'dt-layout-full md:col'
     }
 });
 /* Bootstrap paging button renderer */
