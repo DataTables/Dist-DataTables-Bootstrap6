@@ -1,0 +1,18 @@
+{
+    "js": [
+        "js/dataTables.bootstrap6.js",
+        "js/dataTables.bootstrap6.min.js",
+        "js/dataTables.bootstrap6.min.mjs",
+        "js/dataTables.bootstrap6.mjs"
+    ],
+    "css": [
+        "css/dataTables.bootstrap6.css",
+        "css/dataTables.bootstrap6.min.css"
+    ],
+    "types": [
+        "types/dataTables.bootstrap6.d.ts"
+    ],
+    "src-repo": "http://github.com/DataTables/DataTablesSrc",
+    "last-tag": "3.1.8",
+    "last-sync": "0853f2a1657e7f7be417992ed092d05d1bd7b3ab"
+}

@@ -1,0 +1,56 @@
+{
+    "name": "datatables.net-bs5",
+    "description": "DataTables with styling for [Bootstrap5](https://getbootstrap.com/)",
+    "main": "./js/dataTables.bootstrap6.js",
+    "module": "./js/dataTables.bootstrap6.mjs",
+    "style": "./css/dataTables.bootstrap6.css",
+    "types": "./types/dataTables.bootstrap6.d.ts",
+    "version": "3.1.8",
+    "files": [
+        "js",
+        "css",
+        "types"
+    ],
+    "keywords": [
+        "Bootstrap",
+        "Bootstrap5",
+        "Datatables",
+        "table",
+        "filter",
+        "sort"
+    ],
+    "dependencies": {
+        "datatables.net": "3.1.8"
+    },
+    "author": {
+        "name": "SpryMedia Ltd",
+        "url": "http://datatables.net"
+    },
+    "homepage": "https://datatables.net",
+    "bugs": "https://datatables.net/forums",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/DataTables/DataTablesSrc.git"
+    },
+    "exports": {
+        ".": {
+            "types": "./types/dataTables.bootstrap6.d.ts",
+            "style": "./css/dataTables.bootstrap6.css",
+            "import": "./js/dataTables.bootstrap6.mjs",
+            "require": "./js/dataTables.bootstrap6.js",
+            "default": "./js/dataTables.bootstrap6.mjs"
+        },
+        "./js/*": "./js/*",
+        "./css": {
+            "types": "./types/css.d.ts",
+            "default": "./css/dataTables.bootstrap6.css"
+        },
+        "./css/*": {
+            "types": "./types/css.d.ts",
+            "default": "./css/*"
+        },
+        "./package.json": "./package.json"
+    },
+    "sideEffects": true
+}
